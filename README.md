@@ -6,7 +6,7 @@ Projeto Java Web desenvolvido para gerenciar contatos, permitindo cadastrar, lis
 
 ### Página inicial
 
-![Página inicial](docs/home.png)
+![Página inicial](docs/tela-inicial.png)
 
 ### Listagem de contatos
 
