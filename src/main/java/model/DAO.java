@@ -17,13 +17,13 @@ public class DAO {
 	private String driver = "com.mysql.cj.jdbc.Driver";
 	
 	/** The url. */
-	private String url = "jdbc:mysql://192.168.1.3:3306/dbagenda?useTimezone=true&serverTimezone=UTC";
+	private String url = "jdbc:mysql://localhost:3306/dbagenda?useTimezone=true&serverTimezone=UTC";
 	
 	/** The user. */
-	private String user = "dba";
+	private String user = "root";
 	
 	/** The password. */
-	private String password = "Linux123#";
+	private String password = "123456789";
 
 	/**
 	 * Conectar.
